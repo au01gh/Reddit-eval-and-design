@@ -1,6 +1,6 @@
 # Reddit-eval-and-design
 
-Evaluation of two features from Reddit.com and creaated a new design based on the former
+Evaluation of two features from Reddit.com and created a new design
 
 ## The Two Features Selected
 Feature #1 - Find a saved post
